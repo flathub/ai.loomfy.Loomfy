@@ -15,6 +15,8 @@ modules:
   - name: loomfy
     buildsystem: simple
     build-commands:
+      - install -Dm644 ai.loomfy.Loomfy.metainfo.xml share/metainfo/ai.loomfy.Loomfy.metainfo.xml
+      - rm -f ai.loomfy.Loomfy.metainfo.xml
       - cp -a . /app
     sources:
       - type: archive
@@ -25,3 +27,5 @@ modules:
           url: https://dl.loomfy.ai/apt/dists/stable/main/binary-amd64/Packages
           version-pattern: 'Version: ([\d.]+)'
           url-template: https://dl.loomfy.ai/releases/v$version/Loomfy-$version-x64.tar.gz
+      - type: file
+        path: ai.loomfy.Loomfy.metainfo.xml

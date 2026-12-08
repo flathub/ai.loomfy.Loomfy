@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>ai.loomfy.Loomfy</id>
+  <name>Loomfy</name>
+  <summary>Transcribe meetings locally</summary>
+  <summary xml:lang="pt_BR">Transcreva reuniões localmente</summary>
+  <summary xml:lang="es">Transcribe reuniones localmente</summary>
+  <summary xml:lang="de">Meetings lokal transkribieren</summary>
+  <summary xml:lang="fr">Transcrivez vos réunions localement</summary>
+  <summary xml:lang="ru">Локальная транскрипция встреч</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://loomfy.ai/en/terms/</project_license>
+
+  <developer id="ai.loomfy">
+    <name>Loomfy</name>
+  </developer>
+
+  <description>
+    <p>
+      Loomfy records and transcribes meetings locally using your GPU, with total
+      privacy. Audio never leaves your machine: transcription, participant
+      identification and search all run on device.
+    </p>
+    <p xml:lang="pt_BR">
+      O Loomfy grava e transcreve reuniões localmente usando sua GPU, com total
+      privacidade. O áudio não sai da sua máquina: transcrição, identificação de
+      participantes e busca rodam no próprio dispositivo.
+    </p>
+    <p xml:lang="es">
+      Loomfy graba y transcribe reuniones localmente usando su GPU, con total
+      privacidad. El audio nunca sale de su equipo: la transcripción, la
+      identificación de participantes y la búsqueda se ejecutan en el propio
+      dispositivo.
+    </p>
+    <p xml:lang="de">
+      Loomfy zeichnet Meetings lokal mithilfe Ihrer GPU auf und transkribiert sie
+      mit voller Privatsphäre. Audiodaten verlassen niemals Ihr Gerät:
+      Transkription, Teilnehmererkennung und Suche laufen vollständig lokal.
+    </p>
+    <p xml:lang="fr">
+      Loomfy enregistre et transcrit vos réunions localement grâce à votre GPU, en
+      toute confidentialité. L'audio ne quitte jamais votre ordinateur : la
+      transcription, l'identification des participants et la recherche s'exécutent
+      entièrement sur l'appareil.
+    </p>
+    <p xml:lang="ru">
+      Loomfy записывает и транскрибирует встречи локально с использованием вашего
+      GPU и полной конфиденциальностью. Аудио никогда не покидает компьютер:
+      транскрипция, определение участников и поиск работают прямо на устройстве.
+    </p>
+    <p>Features:</p>
+    <p xml:lang="pt_BR">Recursos:</p>
+    <p xml:lang="es">Características:</p>
+    <p xml:lang="de">Funktionen:</p>
+    <p xml:lang="fr">Fonctionnalités :</p>
+    <p xml:lang="ru">Возможности:</p>
+    <ul>
+      <li>Real-time local transcription with participant identification</li>
+      <li xml:lang="pt_BR">Transcrição local em tempo real com identificação de participantes</li>
+      <li xml:lang="es">Transcripción local en tiempo real con identificación de participantes</li>
+      <li xml:lang="de">Lokale Echtzeit-Transkription mit Teilnehmererkennung</li>
+      <li xml:lang="fr">Transcription locale en temps réel avec identification des participants</li>
+      <li xml:lang="ru">Локальная транскрипция в реальном времени с определением участников</li>
+      <li>GPU-accelerated on-device processing (Vulkan)</li>
+      <li xml:lang="pt_BR">Processamento no dispositivo, acelerado por GPU (Vulkan)</li>
+      <li xml:lang="es">Procesamiento en el dispositivo acelerado por GPU (Vulkan)</li>
+      <li xml:lang="de">GPU-beschleunigte lokale Verarbeitung (Vulkan)</li>
+      <li xml:lang="fr">Traitement local accéléré par GPU (Vulkan)</li>
+      <li xml:lang="ru">Локальная обработка с аппаратным ускорением GPU (Vulkan)</li>
+      <li>Captures both your microphone and system audio</li>
+      <li xml:lang="pt_BR">Captura o microfone e o áudio do sistema</li>
+      <li xml:lang="es">Captura tanto el micrófono como el audio del sistema</li>
+      <li xml:lang="de">Erfasst sowohl Mikrofon als auch Systemaudio</li>
+      <li xml:lang="fr">Capture le microphone ainsi que l'audio du système</li>
+      <li xml:lang="ru">Захват как микрофона, так и системного звука</li>
+      <li>Bring your own AI: connect your API key (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) or run local models with Ollama and LM Studio</li>
+      <li xml:lang="pt_BR">Sua própria IA: conecte sua chave de API (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) ou rode modelos locais com Ollama e LM Studio</li>
+      <li xml:lang="es">Tu propia IA: conecta tu clave de API (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) o ejecuta modelos locales con Ollama y LM Studio</li>
+      <li xml:lang="de">Eigene KI nutzen: Verbinden Sie Ihren API-Schlüssel (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) oder nutzen Sie lokale Modelle mit Ollama und LM Studio</li>
+      <li xml:lang="fr">Votre propre IA : connectez votre clé API (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) ou exécutez des modèles locaux avec Ollama et LM Studio</li>
+      <li xml:lang="ru">Собственный ИИ: подключите свой API-ключ (OpenAI, Google Gemini, Anthropic Claude, DeepSeek) или запускайте локальные модели через Ollama и LM Studio</li>
+      <li>AI summaries, action items and decisions</li>
+      <li xml:lang="pt_BR">Resumos com IA, itens de ação e decisões</li>
+      <li xml:lang="es">Resúmenes con IA, tareas pendientes y decisiones</li>
+      <li xml:lang="de">KI-Zusammenfassungen, Aufgaben und Beschlüsse</li>
+      <li xml:lang="fr">Résumés par IA, points d'action et décisions</li>
+      <li xml:lang="ru">Резюме с помощью ИИ, задачи к исполнению и решения</li>
+      <li>Cross-meeting AI assistant with clickable citations</li>
+      <li xml:lang="pt_BR">Assistente IA entre reuniões com citações clicáveis</li>
+      <li xml:lang="es">Asistente de IA entre reuniones con citas clicables</li>
+      <li xml:lang="de">Meeting-übergreifender KI-Assistent mit klickbaren Quellen</li>
+      <li xml:lang="fr">Assistant IA multi-réunions avec citations cliquables</li>
+      <li xml:lang="ru">ИИ-ассистент по всем встречам с кликабельными ссылками</li>
+      <li>MCP (Model Context Protocol) integration to connect meetings with external AI clients</li>
+      <li xml:lang="pt_BR">Integração MCP (Model Context Protocol) para conectar suas reuniões a clientes de IA externos</li>
+      <li xml:lang="es">Integración MCP (Model Context Protocol) para conectar tus reuniones con clientes de IA externos</li>
+      <li xml:lang="de">MCP-Integration (Model Context Protocol) zur Anbindung Ihrer Meetings an externe KI-Clients</li>
+      <li xml:lang="fr">Intégration MCP (Model Context Protocol) pour connecter vos réunions à des clients IA externes</li>
+      <li xml:lang="ru">Интеграция MCP (Model Context Protocol) для подключения встреч к внешним ИИ-клиентам</li>
+      <li>Keyword alerts while a meeting is running</li>
+      <li xml:lang="pt_BR">Alertas de palavras-chave durante a reunião</li>
+      <li xml:lang="es">Alertas de palabras clave durante la reunión</li>
+      <li xml:lang="de">Schlüsselwort-Benachrichtigungen während des Meetings</li>
+      <li xml:lang="fr">Alertes de mots-clés pendant la réunion</li>
+      <li xml:lang="ru">Оповещения по ключевым словам во время встречи</li>
+      <li>Import audio files (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li xml:lang="pt_BR">Importação de arquivos de áudio (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li xml:lang="es">Importación de archivos de audio (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li xml:lang="de">Import von Audiodateien (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li xml:lang="fr">Importation de fichiers audio (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li xml:lang="ru">Импорт аудиофайлов (MP3, WAV, M4A, OGG, FLAC)</li>
+      <li>Export to PDF and Markdown</li>
+      <li xml:lang="pt_BR">Exportação para PDF e Markdown</li>
+      <li xml:lang="es">Exportación a PDF y Markdown</li>
+      <li xml:lang="de">Export nach PDF und Markdown</li>
+      <li xml:lang="fr">Exportation en PDF et Markdown</li>
+      <li xml:lang="ru">Экспорт в PDF и Markdown</li>
+    </ul>
+    <p>
+      Local recording and transcription are free and require no account,
+      including 3 full sessions to try Pro features. Loomfy Pro is a lifetime
+      license (one-time purchase, no monthly subscription, valid on up to 3
+      devices) that unlocks advanced local features, participant identification,
+      bring-your-own AI (Ollama, LM Studio, or API keys), audio import,
+      exports and MCP. Loomfy Sync and Loomfy AI credit packs are optional for
+      encrypted cloud backup/sync and managed AI.
+    </p>
+    <p xml:lang="pt_BR">
+      Gravar e transcrever localmente é gratuito e não exige conta, incluindo 3
+      sessões completas para experimentar os recursos Pro. O Loomfy Pro é uma
+      licença vitalícia (compra única, sem assinatura mensal, válida em até 3
+      dispositivos) que desbloqueia recursos locais avançados, identificação de
+      participantes, uso com sua própria IA (Ollama, LM Studio ou chaves de
+      API), importação de áudio, exportação e MCP. O Loomfy Sync e pacotes de
+      créditos Loomfy AI são opcionais para backup/sincronização criptografada
+      em nuvem e IA gerenciada.
+    </p>
+    <p xml:lang="es">
+      Grabar y transcribir localmente es gratis y no requiere cuenta,
+      incluyendo 3 sesiones completas para probar las funciones Pro. Loomfy Pro
+      es una licencia vitalicia (compra única, sin suscripción mensual, válida
+      en hasta 3 dispositivos) que desbloquea funciones locales avanzadas,
+      identificación de participantes, uso con tu propia IA (Ollama, LM Studio o
+      claves de API), importación de audio, exportación y MCP. Loomfy Sync y
+      los paquetes de créditos Loomfy AI son opcionales para respaldo/sincronización
+      cifrada en la nube e IA gestionada.
+    </p>
+    <p xml:lang="de">
+      Lokale Aufnahmen und Transkriptionen sind kostenlos und erfordern kein
+      Konto, einschließlich 3 vollständiger Sitzungen zum Testen der
+      Pro-Funktionen. Loomfy Pro ist eine unbefristete Lizenz (Einmalkauf ohne
+      Monatsabo, gültig für bis zu 3 Geräte), die erweiterte lokale Funktionen,
+      Teilnehmererkennung, eigene KI (Ollama, LM Studio oder API-Schlüssel),
+      Audioimport, Exporte und MCP freischaltet. Loomfy Sync und Loomfy
+      AI-Guthabenpakete sind optional für verschlüsselte Cloud-Synchronisierung
+      und verwaltete KI.
+    </p>
+    <p xml:lang="fr">
+      L'enregistrement et la transcription locaux sont gratuits et ne
+      nécessitent aucun compte, avec 3 sessions complètes pour essayer les
+      fonctionnalités Pro. Loomfy Pro est une licence à vie (achat unique, sans
+      abonnement mensuel, valable sur jusqu'à 3 appareils) qui débloque les
+      fonctionnalités locales avancées, l'identification des participants,
+      votre propre IA (Ollama, LM Studio ou clés API), l'importation audio,
+      l'exportation et MCP. Loomfy Sync et les packs de crédits Loomfy AI sont
+      optionnels pour la sauvegarde/synchronisation cloud chiffrée et l'IA gérée.
+    </p>
+    <p xml:lang="ru">
+      Локальная запись и транскрипция бесплатны и не требуют аккаунта, включая
+      3 полные сессии для тестирования функций Pro. Loomfy Pro — это пожизненная
+      лицензия (разовая покупка без ежемесячной подписки, до 3 устройств),
+      открывающая расширенные локальные возможности, определение участников,
+      подключение собственного ИИ (Ollama, LM Studio или API-ключи), импорт
+      аудио, экспорт и MCP. Loomfy Sync и пакеты кредитов Loomfy AI доступны
+      по желанию для зашифрованного облачного резервного копирования и
+      управляемого ИИ.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">ai.loomfy.Loomfy.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://loomfy.ai/screenshots/transcript-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/transcript-pt.webp</image>
+      <caption>Live transcript with speakers separated</caption>
+      <caption xml:lang="pt_BR">Transcrição ao vivo com as vozes separadas</caption>
+      <caption xml:lang="es">Transcripción en vivo con separación de voces</caption>
+      <caption xml:lang="de">Live-Transkription mit Sprechertrennung</caption>
+      <caption xml:lang="fr">Transcription en direct avec intervenants séparés</caption>
+      <caption xml:lang="ru">Живая транскрипция с разделением по голосам</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/summary-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/summary-pt.webp</image>
+      <caption>Summary with decisions and action items</caption>
+      <caption xml:lang="pt_BR">Resumo com decisões e itens de ação</caption>
+      <caption xml:lang="es">Resumen con decisiones y tareas pendientes</caption>
+      <caption xml:lang="de">Zusammenfassung mit Beschlüssen und Aufgaben</caption>
+      <caption xml:lang="fr">Résumé avec décisions et points d'action</caption>
+      <caption xml:lang="ru">Резюме с решениями и списком задач</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/assistant-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/assistant-pt.webp</image>
+      <caption>Ask the AI assistant across all your meetings with clickable citations</caption>
+      <caption xml:lang="pt_BR">Pergunte ao assistente IA cruzando todas as suas reuniões com citações clicáveis</caption>
+      <caption xml:lang="es">Pregunta al asistente de IA en todas tus reuniones con citas clicables</caption>
+      <caption xml:lang="de">Fragen Sie den KI-Assistenten über alle Meetings hinweg mit klickbaren Quellen</caption>
+      <caption xml:lang="fr">Interrogez l'assistant IA sur l'ensemble de vos réunions avec des citations cliquables</caption>
+      <caption xml:lang="ru">Спросите ИИ-ассистента по всем вашим встречам с кликабельными источниками</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/import-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/import-pt.webp</image>
+      <caption>Import and transcribe audio files</caption>
+      <caption xml:lang="pt_BR">Importe e transcreva arquivos de áudio</caption>
+      <caption xml:lang="es">Importa y transcribe archivos de audio</caption>
+      <caption xml:lang="de">Audiodateien importieren und transkribieren</caption>
+      <caption xml:lang="fr">Importez et transcrivez des fichiers audio</caption>
+      <caption xml:lang="ru">Импорт и транскрипция аудиофайлов</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/chat-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/chat-pt.webp</image>
+      <caption>Ask a question about the meeting</caption>
+      <caption xml:lang="pt_BR">Faça uma pergunta sobre a reunião</caption>
+      <caption xml:lang="es">Haga una pregunta sobre la reunión</caption>
+      <caption xml:lang="de">Stellen Sie eine Frage zum Meeting</caption>
+      <caption xml:lang="fr">Posez une question sur la réunion</caption>
+      <caption xml:lang="ru">Задайте вопрос о содержании встречи</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/context-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/context-pt.webp</image>
+      <caption>Context surfaced while the meeting runs</caption>
+      <caption xml:lang="pt_BR">Contexto que aparece durante a reunião</caption>
+      <caption xml:lang="es">Contexto mostrado durante la reunión</caption>
+      <caption xml:lang="de">Relevanter Kontext direkt während des Meetings</caption>
+      <caption xml:lang="fr">Contexte affiché en cours de réunion</caption>
+      <caption xml:lang="ru">Контекст, отображаемый прямо во время встречи</caption>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://loomfy.ai</url>
+  <url type="contact">https://loomfy.ai/en/contact/</url>
+  <url type="bugtracker">https://loomfy.ai/en/contact/</url>
+
+  <content_rating type="oars-1.1"/>
+
+  <branding>
+    <color type="primary" scheme_preference="dark">#1E3A8A</color>
+    <color type="primary" scheme_preference="light">#BFDBFE</color>
+  </branding>
+
+  <releases>
+    <release version="2.0.0" date="2026-12-07">
+      <description>
+        <p>Introduces the lifetime Loomfy Pro desktop license (one-time purchase for up to 3 devices, with 3 free Pro trial sessions), bring-your-own AI (BYOK) with Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude and DeepSeek, local MCP server integration, optional encrypted Loomfy Sync and non-expiring Loomfy AI credit packs, plus interface and stability improvements.</p>
+        <p xml:lang="pt_BR">Introduz a licença vitalícia Loomfy Pro para desktop (compra única para até 3 dispositivos, com 3 sessões Pro gratuitas para testar), suporte à sua própria IA (BYOK) com Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude e DeepSeek, servidor MCP local, Loomfy Sync criptografado opcional e pacotes de créditos Loomfy AI que não expiram, além de melhorias de interface e estabilidade.</p>
+        <p xml:lang="es">Introduce la licencia vitalicia Loomfy Pro de escritorio (compra única para hasta 3 dispositivos, con 3 sesiones Pro gratuitas de prueba), compatibilidad con tu propia IA (BYOK) mediante Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude y DeepSeek, servidor MCP local, Loomfy Sync cifrado opcional y paquetes de créditos Loomfy AI sin caducidad, además de mejoras de interfaz y estabilidad.</p>
+        <p xml:lang="de">Führt die unbefristete Loomfy Pro-Desktoplizenz ein (Einmalkauf für bis zu 3 Geräte, mit 3 kostenlosen Pro-Testsitzungen), Unterstützung für eigene KI (BYOK) mit Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude und DeepSeek, lokale MCP-Serverintegration, optionales verschlüsseltes Loomfy Sync, nicht verfallende Loomfy AI-Guthabenpakete sowie Oberflächen- und Stabilitätsverbesserungen.</p>
+        <p xml:lang="fr">Introduit la licence à vie Loomfy Pro pour ordinateur (achat unique pour jusqu'à 3 appareils, avec 3 sessions d'essai Pro gratuites), votre propre IA (BYOK) avec Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude et DeepSeek, l'intégration d'un serveur MCP local, Loomfy Sync chiffré en option, des packs de crédits Loomfy AI sans expiration, ainsi que des améliorations d'interface et de stabilité.</p>
+        <p xml:lang="ru">Представлена пожизненная лицензия Loomfy Pro для компьютера (разовая покупка до 3 устройств, 3 бесплатные пробные сессии Pro), поддержка собственного ИИ (BYOK) с Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude и DeepSeek, локальный MCP-сервер, опциональная зашифрованная синхронизация Loomfy Sync и бессрочные пакеты кредитов Loomfy AI, а также улучшения интерфейса и стабильности.</p>
+      </description>
+    </release>
+    <release version="1.11.0" date="2026-11-27">
+      <description>
+        <p>Introduces the Cross-Meeting AI Assistant with clickable citations, a floating Ask-AI bar over session transcripts, a redesigned Workspaces manager, localized currency pricing with Pix Automático and UPI Autopay support, and stability improvements.</p>
+        <p xml:lang="pt_BR">Introduz o Assistente IA entre reuniões com citações clicáveis, barra flutuante para perguntar à IA sobre transcrições, gerenciador de Workspaces repaginado, preços em moeda local com Pix Automático e UPI Autopay e melhorias de estabilidade.</p>
+        <p xml:lang="es">Introduce el Asistente IA entre reuniones con citas clicables, barra flotante para preguntar a la IA sobre transcripciones, gestor de Espacios de trabajo renovado, precios en moneda local con Pix Automático y UPI Autopay, y mejoras de estabilidad.</p>
+        <p xml:lang="de">Führt den Meeting-übergreifenden KI-Assistenten mit klickbaren Quellen, eine schwebende KI-Frageleiste über Transkripten, einen überarbeiteten Arbeitsbereichs-Manager, Preise in Landeswährung mit Pix Automático und UPI Autopay sowie Stabilitätsverbesserungen ein.</p>
+        <p xml:lang="fr">Introduit l'Assistant IA multi-réunions avec citations cliquables, une barre flottante pour interroger l'IA sur les transcriptions, un gestionnaire d'Espaces de travail repensé, la tarification en devise locale avec Pix Automático et UPI Autopay, ainsi que des améliorations de stabilité.</p>
+        <p xml:lang="ru">Добавлен ИИ-ассистент по всем встречам с кликабельными источниками, плавающая панель вопросов к ИИ поверх транскрипций, обновлённый менеджер рабочих пространств, цены в местной валюте с поддержкой Pix Automático и UPI Autopay, а также улучшения стабильности.</p>
+      </description>
+    </release>
+    <release version="1.9.1" date="2026-10-28">
+      <description>
+        <p>Improves audio capture reliability with actionable device initialization diagnostics and smart alerts for system audio silence during meetings.</p>
+        <p xml:lang="pt_BR">Aprimora a confiabilidade da captura de áudio com diagnóstico acionável na inicialização de dispositivos e alertas inteligentes de silêncio do sistema em reuniões.</p>
+      </description>
+    </release>
+    <release version="1.9.0" date="2026-10-21">
+      <description>
+        <p>Adds audio file import with drag-and-drop support, introduces a redesigned recording cockpit with unified engine selection, and includes general stability and performance improvements.</p>
+        <p xml:lang="pt_BR">Adiciona importação de arquivos de áudio com suporte a arrastar e soltar, introduz um novo cockpit de gravação com seleção unificada de motores e inclui melhorias gerais de estabilidade e desempenho.</p>
+      </description>
+    </release>
+    <release version="1.8.1" date="2026-10-02">
+      <description>
+        <p>Adds full interface and PDF export support for Spanish, German, French, and Russian. Includes stability improvements to audio capture and text selection.</p>
+        <p xml:lang="pt_BR">Adiciona suporte completo na interface e exportação de PDF para Espanhol, Alemão, Francês e Russo. Inclui melhorias de estabilidade na captura de áudio e na seleção de texto.</p>
+        <p xml:lang="es">Añade compatibilidad completa de interfaz y exportación a PDF para español, alemán, francés y ruso. Incluye mejoras de estabilidad en la captura de audio y selección de texto.</p>
+        <p xml:lang="de">Vollständige Unterstützung der Benutzeroberfläche und des PDF-Exports für Spanisch, Deutsch, Französisch und Russisch hinzugefügt. Enthält Stabilitätsverbesserungen bei der Audioerfassung und Textauswahl.</p>
+        <p xml:lang="fr">Ajout de la prise en charge complète de l'interface et de l'exportation PDF pour l'espagnol, l'allemand, le français et le russe. Comprend des améliorations de stabilité pour la capture audio et la sélection de texte.</p>
+        <p xml:lang="ru">Добавлена полная поддержка интерфейса и экспорта PDF на испанском, немецком, французском и русском языках. Включает улучшения стабильности захвата звука и выделения текста.</p>
+      </description>
+    </release>
+    <release version="1.6.2" date="2026-08-25">
+      <description>
+        <p>Loomfy now starts on Windows machines without a Vulkan runtime, instead of failing at launch. The transcription engine no longer crashes while detecting graphics cards, and the app has a new icon on every platform.</p>
+        <p xml:lang="pt_BR">O Loomfy agora abre em máquinas Windows sem runtime Vulkan, em vez de falhar ao iniciar. O motor de transcrição não trava mais ao detectar as placas de vídeo, e o app tem um ícone novo em todas as plataformas.</p>
+      </description>
+    </release>
+    <release version="1.6.1" date="2026-08-20">
+      <description>
+        <p>Fixes transcription refusing to start on Windows machines that lack the Visual C++ runtime. On Linux, the Flatpak install link now opens in your software centre instead of being shown as text.</p>
+        <p xml:lang="pt_BR">Corrige a transcrição que se recusava a iniciar em máquinas Windows sem o runtime do Visual C++. No Linux, o link de instalação do Flatpak agora abre na central de aplicativos em vez de ser exibido como texto.</p>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-08-19">
+      <description>
+        <p>You can now ask a question while a recording is still running and get an answer from what has been said so far. Loomfy also warns you when a recording has captured nothing but silence, rather than letting it run to the end, and the credit checks before a cloud recording no longer stop a session for the wrong reason.</p>
+        <p xml:lang="pt_BR">Agora dá para fazer uma pergunta enquanto a gravação ainda está rodando e receber a resposta a partir do que já foi dito. O Loomfy também avisa quando uma gravação capturou apenas silêncio, em vez de deixá-la seguir até o fim, e as verificações de crédito antes de uma gravação em nuvem não interrompem mais a sessão pelo motivo errado.</p>
+      </description>
+    </release>
+    <release version="1.5.2" date="2026-08-12">
+      <description>
+        <p>The encryption key is now reached through the desktop portal, so Loomfy keeps working inside a sandbox. A lost key no longer prevents the app from starting, and notifications go through the portal as well.</p>
+        <p xml:lang="pt_BR">A chave de cifra passa a ser obtida pelo portal do desktop, então o Loomfy continua funcionando dentro do sandbox. Uma chave perdida não impede mais o app de abrir, e as notificações também passam pelo portal.</p>
+      </description>
+    </release>
+    <release version="1.5.1" date="2026-08-10">
+      <description>
+        <p>Saving an export now goes through the desktop portal, so choosing where to write the file works inside a Flatpak.</p>
+        <p xml:lang="pt_BR">Salvar uma exportação passa pelo portal do desktop, então escolher onde gravar o arquivo funciona dentro de um Flatpak.</p>
+      </description>
+    </release>
+    <release version="1.5.0" date="2026-08-09">
+      <description>
+        <p>Installs from the .deb now receive updates through apt automatically, without downloading a new file each time. Inside a Flatpak, Loomfy leaves updating to the packaging system instead of prompting you.</p>
+        <p xml:lang="pt_BR">Instalações pelo .deb passam a receber atualizações automaticamente pelo apt, sem baixar um arquivo novo a cada vez. Dentro de um Flatpak, o Loomfy deixa a atualização para o sistema de pacotes em vez de avisar você.</p>
+      </description>
+    </release>
+    <release version="1.4.6" date="2026-08-05">
+      <description>
+        <p>When the transcription engine fails to start, the diagnostics now name the library responsible instead of reporting a generic failure.</p>
+        <p xml:lang="pt_BR">Quando o motor de transcrição falha ao iniciar, o diagnóstico passa a nomear a biblioteca responsável em vez de reportar uma falha genérica.</p>
+      </description>
+    </release>
+    <release version="1.4.5" date="2026-08-02">
+      <description>
+        <p>Removes a transcription mode that could hang before producing anything, so a recording no longer stalls silently. Includes a round of security and performance corrections.</p>
+        <p xml:lang="pt_BR">Remove um modo de transcrição que podia travar antes de produzir qualquer coisa, então uma gravação não fica mais parada em silêncio. Inclui uma rodada de correções de segurança e desempenho.</p>
+      </description>
+    </release>
+    <release version="1.4.4" date="2026-08-01">
+      <description>
+        <p>The recommended local model is now chosen from your hardware instead of varying between runs. Refunds and chargebacks now cancel the subscription properly.</p>
+        <p xml:lang="pt_BR">O modelo local recomendado passa a ser escolhido pelo seu hardware, em vez de variar entre execuções. Reembolsos e chargebacks agora cancelam a assinatura corretamente.</p>
+      </description>
+    </release>
+    <release version="1.4.3" date="2026-07-31">
+      <description>
+        <p>Adds coupon codes at checkout and retires the MAX plan.</p>
+        <p xml:lang="pt_BR">Adiciona cupons de desconto no checkout e aposenta o plano MAX.</p>
+      </description>
+    </release>
+    <release version="1.4.2" date="2026-07-29">
+      <description>
+        <p>Local transcriptions now report how long they took and on what hardware, which makes slow machines possible to identify.</p>
+        <p xml:lang="pt_BR">Transcrições locais passam a reportar quanto tempo levaram e em qual hardware, o que torna possível identificar máquinas lentas.</p>
+      </description>
+    </release>
+    <release version="1.4.1" date="2026-07-25">
+      <description>
+        <p>Loomfy now checks that the transcription engine and the language models are ready before a recording starts, and repairs a missing model instead of failing part-way through.</p>
+        <p xml:lang="pt_BR">O Loomfy passa a verificar se o motor de transcrição e os modelos de idioma estão prontos antes de a gravação começar, e repara um modelo ausente em vez de falhar no meio do caminho.</p>
+      </description>
+    </release>
+    <release version="1.4.0" date="2026-07-24">
+      <description>
+        <p>Security fixes to signing in: a deleted account can no longer be brought back, and a reused session token now signs you out.</p>
+        <p xml:lang="pt_BR">Correções de segurança no login: uma conta excluída não pode mais ser trazida de volta, e um token de sessão reutilizado agora desconecta você.</p>
+      </description>
+    </release>
+  </releases>
+</component>
