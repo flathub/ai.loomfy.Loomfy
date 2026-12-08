@@ -182,28 +182,54 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://loomfy.ai/screenshots/transcript-en.webp</image>
-      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/transcript-pt.webp</image>
-      <caption>Live transcript with speakers separated</caption>
-      <caption xml:lang="pt_BR">Transcrição ao vivo com as vozes separadas</caption>
-      <caption xml:lang="es">Transcripción en vivo con separación de voces</caption>
-      <caption xml:lang="de">Live-Transkription mit Sprechertrennung</caption>
-      <caption xml:lang="fr">Transcription en direct avec intervenants séparés</caption>
-      <caption xml:lang="ru">Живая транскрипция с разделением по голосам</caption>
+      <image>https://loomfy.ai/screenshots/record-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/record-pt.webp</image>
+      <image xml:lang="es">https://loomfy.ai/screenshots/record-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/record-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/record-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/record-ru.webp</image>
+      <caption>Record and transcribe meetings 100% on your device</caption>
+      <caption xml:lang="pt_BR">Grave e transcreva reuniões 100% no seu dispositivo</caption>
+      <caption xml:lang="es">Graba y transcribe reuniones 100 % en tu dispositivo</caption>
+      <caption xml:lang="de">Meetings zu 100 % lokal auf Ihrem Gerät aufzeichnen und transkribieren</caption>
+      <caption xml:lang="fr">Enregistrez et transcrivez vos réunions 100 % sur votre appareil</caption>
+      <caption xml:lang="ru">Записывайте и транскрибируйте встречи полностью на вашем устройстве</caption>
     </screenshot>
     <screenshot>
       <image>https://loomfy.ai/screenshots/summary-en.webp</image>
       <image xml:lang="pt_BR">https://loomfy.ai/screenshots/summary-pt.webp</image>
-      <caption>Summary with decisions and action items</caption>
-      <caption xml:lang="pt_BR">Resumo com decisões e itens de ação</caption>
-      <caption xml:lang="es">Resumen con decisiones y tareas pendientes</caption>
-      <caption xml:lang="de">Zusammenfassung mit Beschlüssen und Aufgaben</caption>
-      <caption xml:lang="fr">Résumé avec décisions et points d'action</caption>
-      <caption xml:lang="ru">Резюме с решениями и списком задач</caption>
+      <image xml:lang="es">https://loomfy.ai/screenshots/summary-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/summary-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/summary-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/summary-ru.webp</image>
+      <caption>AI summary with participants, decisions and action items</caption>
+      <caption xml:lang="pt_BR">Resumo com IA, participantes, decisões e itens de ação</caption>
+      <caption xml:lang="es">Resumen con IA, participantes, decisiones y tareas pendientes</caption>
+      <caption xml:lang="de">KI-Zusammenfassung mit Teilnehmern, Beschlüssen und Aufgaben</caption>
+      <caption xml:lang="fr">Résumé par IA avec participants, décisions et points d'action</caption>
+      <caption xml:lang="ru">Резюме от ИИ с участниками, решениями и списком задач</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://loomfy.ai/screenshots/transcript-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/transcript-pt.webp</image>
+      <image xml:lang="es">https://loomfy.ai/screenshots/transcript-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/transcript-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/transcript-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/transcript-ru.webp</image>
+      <caption>Transcript with participants automatically separated</caption>
+      <caption xml:lang="pt_BR">Transcrição com participantes separados automaticamente</caption>
+      <caption xml:lang="es">Transcripción con participantes separados automáticamente</caption>
+      <caption xml:lang="de">Transkription mit automatischer Teilnehmererkennung</caption>
+      <caption xml:lang="fr">Transcription avec identification automatique des participants</caption>
+      <caption xml:lang="ru">Транскрипция с автоматическим разделением участников</caption>
     </screenshot>
     <screenshot>
       <image>https://loomfy.ai/screenshots/assistant-en.webp</image>
       <image xml:lang="pt_BR">https://loomfy.ai/screenshots/assistant-pt.webp</image>
+      <image xml:lang="es">https://loomfy.ai/screenshots/assistant-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/assistant-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/assistant-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/assistant-ru.webp</image>
       <caption>Ask the AI assistant across all your meetings with clickable citations</caption>
       <caption xml:lang="pt_BR">Pergunte ao assistente IA cruzando todas as suas reuniões com citações clicáveis</caption>
       <caption xml:lang="es">Pregunta al asistente de IA en todas tus reuniones con citas clicables</caption>
@@ -212,34 +238,32 @@
       <caption xml:lang="ru">Спросите ИИ-ассистента по всем вашим встречам с кликабельными источниками</caption>
     </screenshot>
     <screenshot>
+      <image>https://loomfy.ai/screenshots/byok-en.webp</image>
+      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/byok-pt.webp</image>
+      <image xml:lang="es">https://loomfy.ai/screenshots/byok-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/byok-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/byok-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/byok-ru.webp</image>
+      <caption>Bring your own AI: Ollama, LM Studio or your own API key</caption>
+      <caption xml:lang="pt_BR">Use sua própria IA: Ollama, LM Studio ou sua chave de API</caption>
+      <caption xml:lang="es">Usa tu propia IA: Ollama, LM Studio o tu propia clave de API</caption>
+      <caption xml:lang="de">Eigene KI nutzen: Ollama, LM Studio oder eigener API-Schlüssel</caption>
+      <caption xml:lang="fr">Utilisez votre propre IA : Ollama, LM Studio ou votre clé API</caption>
+      <caption xml:lang="ru">Подключите свой ИИ: Ollama, LM Studio или собственный API-ключ</caption>
+    </screenshot>
+    <screenshot>
       <image>https://loomfy.ai/screenshots/import-en.webp</image>
       <image xml:lang="pt_BR">https://loomfy.ai/screenshots/import-pt.webp</image>
+      <image xml:lang="es">https://loomfy.ai/screenshots/import-es.webp</image>
+      <image xml:lang="de">https://loomfy.ai/screenshots/import-de.webp</image>
+      <image xml:lang="fr">https://loomfy.ai/screenshots/import-fr.webp</image>
+      <image xml:lang="ru">https://loomfy.ai/screenshots/import-ru.webp</image>
       <caption>Import and transcribe audio files</caption>
       <caption xml:lang="pt_BR">Importe e transcreva arquivos de áudio</caption>
       <caption xml:lang="es">Importa y transcribe archivos de audio</caption>
       <caption xml:lang="de">Audiodateien importieren und transkribieren</caption>
       <caption xml:lang="fr">Importez et transcrivez des fichiers audio</caption>
       <caption xml:lang="ru">Импорт и транскрипция аудиофайлов</caption>
-    </screenshot>
-    <screenshot>
-      <image>https://loomfy.ai/screenshots/chat-en.webp</image>
-      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/chat-pt.webp</image>
-      <caption>Ask a question about the meeting</caption>
-      <caption xml:lang="pt_BR">Faça uma pergunta sobre a reunião</caption>
-      <caption xml:lang="es">Haga una pregunta sobre la reunión</caption>
-      <caption xml:lang="de">Stellen Sie eine Frage zum Meeting</caption>
-      <caption xml:lang="fr">Posez une question sur la réunion</caption>
-      <caption xml:lang="ru">Задайте вопрос о содержании встречи</caption>
-    </screenshot>
-    <screenshot>
-      <image>https://loomfy.ai/screenshots/context-en.webp</image>
-      <image xml:lang="pt_BR">https://loomfy.ai/screenshots/context-pt.webp</image>
-      <caption>Context surfaced while the meeting runs</caption>
-      <caption xml:lang="pt_BR">Contexto que aparece durante a reunião</caption>
-      <caption xml:lang="es">Contexto mostrado durante la reunión</caption>
-      <caption xml:lang="de">Relevanter Kontext direkt während des Meetings</caption>
-      <caption xml:lang="fr">Contexte affiché en cours de réunion</caption>
-      <caption xml:lang="ru">Контекст, отображаемый прямо во время встречи</caption>
     </screenshot>
   </screenshots>
 
