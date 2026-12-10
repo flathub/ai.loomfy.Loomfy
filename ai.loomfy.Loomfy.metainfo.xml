@@ -279,6 +279,7 @@
   </branding>
 
   <releases>
+    <release version="2.0.1" date="2026-12-09"/>
     <release version="2.0.0" date="2026-12-07">
       <description>
         <p>Introduces the lifetime Loomfy Pro desktop license (one-time purchase for up to 3 devices, with 3 free Pro trial sessions), bring-your-own AI (BYOK) with Ollama, LM Studio, OpenAI, Google Gemini, Anthropic Claude and DeepSeek, local MCP server integration, optional encrypted Loomfy Sync and non-expiring Loomfy AI credit packs, plus interface and stability improvements.</p>
