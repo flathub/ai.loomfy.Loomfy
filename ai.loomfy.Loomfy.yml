@@ -20,8 +20,8 @@ modules:
       - cp -a . /app
     sources:
       - type: archive
-        url: https://dl.loomfy.ai/releases/v2.0.1/Loomfy-2.0.1-x64.tar.gz
-        sha256: 95714c08cfc3f4fc6e9c4a78bd8797020e7472c45bbfac0c7b5b131c0c395d0b
+        url: https://dl.loomfy.ai/releases/v2.0.2/Loomfy-2.0.2-x64.tar.gz
+        sha256: 44b71df78613880cd78fb5a72b5ded347acf694c9114764e806c3e0e2a478bfb
         x-checker-data:
           type: html
           url: https://dl.loomfy.ai/apt/dists/stable/main/binary-amd64/Packages
